@@ -1,0 +1,3 @@
+# Filozofia DevOps
+
+Według mnie DevOps jest jednocześnie narzędziami i ideologią/praktyką. Narzędziami ponieważ, umożliwiają aktualizację oprogramowania natychmiast po otrzymaniu świeżej paczki od programistów, dają możliwości automatyzacji procesów co ogranicza ryzyko m.in powstawania błędów. Jest również filozofią ponieważ, zakłada ciągły rozwój - poprzez współpracę (każdy członek zespołu ma swój wkład i ponosi odpowiedzialność) jak i małe lecz częste usprawnienia. Małymi kroczkami do przodu, tyczy się to również automatyzacji, rozwój oznacza również obserwację, które z czynności wymagają na tyle częstego powtarzania, że można pomyśleć o tym aby wykonywały się same dając czas na dalsze planowanie, wdrażanie.
