@@ -31,4 +31,5 @@ Polecenie `sudo du -sh /var/*` pokazuje rozmiar podkatalogów w KB i MB. Najwię
 60K     /var/tmp 
 ```
 
-export przekazuje zmienną w dół, do procesów uruchomionych z tej powłoki, a nie w bok, do innych sesji. Żeby zmienna była dostępna zawsze, zapisuje się ją w ~/.profile.
+### export
+ przekazuje zmienną w dół, do procesów uruchomionych z tej powłoki, a nie w bok, do innych sesji. Żeby zmienna była dostępna zawsze, zapisuje się ją w ~/.profile.
