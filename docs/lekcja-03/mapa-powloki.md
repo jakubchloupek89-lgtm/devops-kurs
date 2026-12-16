@@ -1,4 +1,4 @@
-markdown
+
 # Mapa mojej powłoki
 
 | Polecenie | Poziom hierarchii (type) | Ścieżka (command -v / which) | Pakiet (dpkg -S) |
